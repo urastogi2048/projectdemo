@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737604578550",
+    "project_id": "lingodemo-86938",
+    "storage_bucket": "lingodemo-86938.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737604578550:android:a33f16308632f5fd2a10d7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBui87onGOM1NGCjQTNZLTCAlkcIn43RIg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

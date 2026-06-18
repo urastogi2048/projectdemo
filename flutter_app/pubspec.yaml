@@ -1,5 +1,5 @@
-name: flutter_app
-description: "A new Flutter project."
+name: LingoBreeze
+description: "LingoBreeze vocabulary app."
 publish_to: 'none'
 version: 0.1.0+1
 
@@ -13,7 +13,7 @@ dependencies:
   dio: ^5.9.2
   firebase_core: ^4.11.0
   cloud_firestore: ^6.6.0
-  
+  google_fonts: ^6.2.1
 
 dev_dependencies:
   flutter_test:

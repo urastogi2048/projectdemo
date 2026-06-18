@@ -5,11 +5,8 @@
 class ApiConstants {
   const ApiConstants._();
 
-  /// Base URL of the Node.js backend.
-  ///
-  /// For Android emulator use `http://10.0.2.2:3000`.
-  /// For iOS simulator or physical device use your machine's LAN IP.
-  static const String baseUrl = 'http://10.0.2.2:3000';
+  /// Base URL of the Node.js backend (hosted on Render).
+  static const String baseUrl = 'https://projectdemo-4407.onrender.com';
 
   /// GET /words – retrieves all available vocabulary words.
   static const String wordsEndpoint = '/words';
